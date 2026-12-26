@@ -1,0 +1,4 @@
+<resources>
+    <!-- Replaced per build with a name derived from the URL (example.com → Example). -->
+    <string name="app_name">Web2APK</string>
+</resources>

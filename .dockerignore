@@ -1,0 +1,6 @@
+.git
+**/.gradle
+**/.kotlin
+**/build
+**/__pycache__
+README.md

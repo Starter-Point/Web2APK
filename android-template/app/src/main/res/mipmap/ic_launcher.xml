@@ -1,0 +1,20 @@
+<!-- Android 7.x (no adaptive icons): the same globe on a round background. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/ic_launcher_background"
+        android:pathData="M4,54a50,50 0 1,0 100,0a50,50 0 1,0 -100,0z" />
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="1.6"
+        android:scaleY="1.6">
+        <path
+            android:pathData="M32,54a22,22 0 1,0 44,0a22,22 0 1,0 -44,0z M54,32c-7,6 -10,14 -10,22s3,16 10,22 M54,32c7,6 10,14 10,22s-3,16 -10,22 M54,32v44 M32,54h44 M34.5,44h39 M34.5,64h39"
+            android:strokeWidth="3"
+            android:strokeColor="#FFFFFF" />
+    </group>
+</vector>
